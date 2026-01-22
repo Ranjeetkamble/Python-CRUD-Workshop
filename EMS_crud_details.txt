@@ -1,0 +1,31 @@
+####Employee Management System
+
+#1. Login for Admin
+#2. Operations(behaviour) performed by admin
+	#choose option in constructor
+	#2.1. Add employee
+	#2.2. Show all employees
+	#2.3. Search employee
+	#2.4. Update employee
+	#2.5. Delete employee
+
+#3. dictionary
+
+#4. database (also adding adaptability to work with both)
+
+✅ Why we need a database
+To store data permanently
+To handle large amounts of data
+To provide fast searching and updates
+To maintain data accuracy and consistency
+To allow multiple users to access data
+To keep data secure
+To support backup and recovery
+
+✅ When we need a database
+When data must be stored long-term
+When an app handles big or growing data
+When security and permissions are required
+When multiple users will use the system
+When fast search/filtering is needed
+When different data items have relationships (e.g., employees → departments)
